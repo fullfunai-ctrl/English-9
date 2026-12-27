@@ -1,1 +1,37 @@
-{"name":"انگلیسی پایهٔ نهم","short_name":"انگلیسی ۹","description":"یادگیری لغات و جمله‌های کتاب انگلیسی پایهٔ نهم","lang":"fa","dir":"rtl","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#eef8f8","theme_color":"#2aa3a8","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "id": "./",
+ "name": "کارگاه زبان انگلیسی هشتم",
+ "short_name": "انگلیسی هشتم",
+ "description": "تمرین لغات، جمله‌ها و دیکته‌ی کتاب Prospect 2",
+ "lang": "fa",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef3f9",
+ "theme_color": "#2563eb",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
